@@ -2173,10 +2173,10 @@ browserslist@^4.0.0, browserslist@^4.21.4, browserslist@^4.24.0, browserslist@^4
     node-releases "^2.0.57"
     update-browserslist-db "^1.3.3"
 
-buefy@^3.1.0:
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/buefy/-/buefy-3.1.0.tgz#3a60ba2268b56b2d954a82b1d4e03ff0a3a6dbd7"
-  integrity sha512-c7W9jBI0m9kHREc+nL1Z9He67AbnMFIP9CmA2GbmvJcqhgu47W8uvakH8IZ7IYKUsc5yjisLKy3GpJ89cNgR7A==
+buefy@^3.4.1:
+  version "3.4.1"
+  resolved "https://registry.yarnpkg.com/buefy/-/buefy-3.4.1.tgz#4d4a01bfbd02e57695f18ff37a239fbf26282288"
+  integrity sha512-5sn2mMqsSthl9h5+eLqPGrvMD1qMSfCJdNullCVvbg/XGd9NSTSYIpF1eNyc6mkuj1BXB36ZtDT3xQC8UeQp+Q==
   dependencies:
     bulma "^1.0.4"
 
